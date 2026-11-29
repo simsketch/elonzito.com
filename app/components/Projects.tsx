@@ -8,23 +8,50 @@ const INITIAL_VISIBLE = Infinity
 
 const startups = [
   {
+    title: "StarGuardOS",
+    description: "The operating system StarGuard Labs builds for every client: AI departments handle content, social, marketing, intake and operations, you approve the work from any device, and every number shows where it came from. It already runs a working law firm.",
+    link: "https://www.starguardlabs.com/starguardos",
+    image: "/projects/starguardos.png",
+    tags: ["Next.js", "Python", "AI Agents", "Co-owner, StarGuard Labs"],
+    period: "2026 — Present",
+    number: "01"
+  },
+  {
+    title: "500x Engineer",
+    description: "A YouTube channel and free Skool community about building with AI. The newest AI tools tested the week they launch, explained in daily Shorts and long-form episodes, then built with live. Most of the production runs on an agent pipeline: research, fact-checking, voice, render and publishing.",
+    link: "https://www.500xengineer.com/",
+    image: "/projects/500xengineer.png",
+    tags: ["Claude Code", "HyperFrames", "AI Agents", "Founder"],
+    period: "2026 — Present",
+    number: "02"
+  },
+  {
+    title: "Teamadoo",
+    description: "The bilingual club app for youth sports. Directors get one dashboard for the whole club, coaches get schedules, team chat, game-day tools and a 3D Tactics Board for 32 sports, and families stay in the loop in French or English, with Teamadoo AI to answer questions.",
+    link: "https://teamadoo.com/",
+    image: "/projects/teamadoo.png",
+    tags: ["Next.js", "Expo", "React Native", "Lead Engineer"],
+    period: "2026 — Present",
+    number: "03"
+  },
+  {
     title: "KidCash",
-    description: "Digital allowance tracker that helps parents manage children's allowances and monitor savings goals with a fun, kid-friendly interface.",
-    link: "https://kidcash.online/",
+    description: "Allowance tracker that teaches kids money skills: automated allowances, printable QR bills, savings interest, and the KidCash Universe of money lessons and games. Free for one kid.",
+    link: "https://www.kidcashapp.com/",
     image: "/projects/kidcash.png",
     github: "https://github.com/simsketch/kidcash",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Founder"],
     period: "2024 — Present",
-    number: "01"
+    number: "04"
   },
   {
     title: "TimeIQ",
-    description: "Smart scheduling platform that eliminates email-based meeting coordination. Shareable booking links with calendar sync, automatic timezone detection, and configurable buffer times.",
+    description: "Forward it a soccer PDF, a band email or a team-app screenshot and every event lands on your calendar. One booking link for all your calendars, with your open times shown in any time zone.",
     link: "https://timeiq.app/",
     image: "/projects/timeiq.png",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Founder"],
     period: "2024 — Present",
-    number: "02"
+    number: "05"
   },
   {
     title: "DocumentIQ",
@@ -33,7 +60,7 @@ const startups = [
     image: "/projects/documentiq.png",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Founder"],
     period: "2024 — Present",
-    number: "03"
+    number: "06"
   },
   {
     title: "DevToolbox",
@@ -43,7 +70,7 @@ const startups = [
     github: "https://github.com/simsketch/devtoolbox",
     tags: ["Rust", "Tauri", "Desktop", "Founder"],
     period: "2024 — Present",
-    number: "04"
+    number: "07"
   },
   {
     title: "FreeUpSpace",
@@ -53,36 +80,36 @@ const startups = [
     github: "https://github.com/simsketch/freeupspace",
     tags: ["Swift", "macOS", "Native", "Founder"],
     period: "2024 — Present",
-    number: "05"
+    number: "08"
   },
   {
     title: "TouchGuides",
-    description: "Everything you need to host! TouchGuides allows hosts to create personalized recommendations for their guests, ensuring a unique and memorable stay.",
+    description: "Digital guidebooks for vacation rentals. Hosts build a mobile guidebook with WiFi, check-in, house rules and directions in minutes, then share it with guests as one link.",
     link: "https://touchguides.com/",
     image: "/projects/touchguides.png",
     tags: ["React", "Node.js", "MongoDB", "Founder"],
     period: "Feb 2023 — Present",
     location: "Syracuse, NY",
-    number: "06"
+    number: "09"
   },
   {
     title: "Avilon AI",
-    description: "AI-powered conversation rehearsal platform. Create digital twins from a photo and voice sample, then practice difficult conversations with realistic lip-synced video responses.",
+    description: "AI therapy companion for everyday mental wellness: a supportive space to talk things through, between sessions or whenever you need it.",
     link: "https://avilonai.com/",
     image: "/projects/avilonai.png",
     github: "https://github.com/simsketch/avilonai.com",
     tags: ["Next.js", "TypeScript", "AI/ML", "Founder"],
     period: "2024 — Present",
-    number: "07"
+    number: "10"
   },
   {
     title: "CampsiteIQ",
-    description: "All-in-one campground management software with an AI reservation assistant, digital guidebooks, and a centralized operations dashboard for properties and analytics.",
+    description: "Software suite for campgrounds, RV parks and glamping sites: digital guidebooks for guests and an AI assistant that handles reservations.",
     link: "https://campsiteiq.com/",
     image: "/projects/campsiteiq.png",
     tags: ["Astro", "TypeScript", "AI", "Founder"],
     period: "2024 — Present",
-    number: "08"
+    number: "11"
   },
   {
     title: "HealthCompass",
@@ -91,17 +118,17 @@ const startups = [
     image: "/projects/healthcompass.png",
     tags: ["Next.js", "TypeScript", "AI/ML", "Founder"],
     period: "2024 — Present",
-    number: "09"
+    number: "12"
   },
   {
     title: "MemoryIQ",
-    description: "AI-powered shared memory platform. Capture thoughts from anywhere, search by meaning, and share knowledge across all your AI tools — one brain for every AI.",
+    description: "AI-powered second brain. Capture thoughts, organize what you know, and let AI surface insights from your personal knowledge base.",
     link: "https://memoryiq.app/",
     image: "/projects/memoryiq.png",
     github: "https://github.com/simsketch/memoryiq",
     tags: ["Next.js", "TypeScript", "AI", "Founder"],
     period: "2025 — Present",
-    number: "10"
+    number: "13"
   },
   {
     title: "LawIQ",
@@ -111,16 +138,16 @@ const startups = [
     github: "https://github.com/simsketch/lawiq",
     tags: ["Next.js", "TypeScript", "AI", "Founder"],
     period: "2025 — Present",
-    number: "11"
+    number: "14"
   },
   {
     title: "ScopeHero",
-    description: "AI-powered proposal generator for freelancers and small agencies. Turn a plain-language project description into a complete, branded, interactive HTML proposal — scope of work, investment breakdown, roadmap, and more.",
+    description: "AI proposals for agencies. Describe a project and get a client-ready proposal in minutes, with scope, phases, risks, roadmap and pricing written in your agency's voice.",
     link: "https://scopehero.online/",
     image: "/projects/scopehero.png",
     tags: ["Next.js", "TypeScript", "AI", "Founder"],
     period: "2025 — Present",
-    number: "12"
+    number: "15"
   },
   {
     title: "Reserve.Team",
@@ -130,7 +157,7 @@ const startups = [
     github: "https://github.com/simsketch/ai-reservation-bot",
     tags: ["Next.js", "TypeScript", "AI", "Founder"],
     period: "2024 — Present",
-    number: "13"
+    number: "16"
   },
   {
     title: "Brainstamp",
@@ -140,7 +167,7 @@ const startups = [
     github: "https://github.com/simsketch/brainstamp",
     tags: ["Next.js", "TypeScript", "Tesseract.js", "Founder"],
     period: "2025 — Present",
-    number: "14"
+    number: "17"
   },
   {
     title: "Build The Door",
@@ -150,27 +177,26 @@ const startups = [
     github: "https://github.com/simsketch/buildthedoor",
     tags: ["Next.js", "TypeScript", "MongoDB", "AI", "Founder"],
     period: "2025 — Present",
-    number: "15"
+    number: "18"
   },
   {
     title: "FeedbackIQ",
-    description: "Drop a widget on your site, collect user feedback, and let an AI agent read your codebase and open a pull request — automatically turning suggestions into code changes.",
+    description: "User feedback, shipped as code. A widget collects feedback on your site, then Claude reads it, writes the change and opens the pull request on GitHub.",
     link: "https://www.feedbackiq.app/",
     image: "/projects/feedbackiq.png",
     github: "https://github.com/simsketch/feedbackiq",
     tags: ["Next.js", "TypeScript", "AI", "Founder"],
     period: "2025 — Present",
-    number: "16"
+    number: "19"
   },
   {
     title: "FrameIQ",
-    description: "Native macOS screen capture app with screenshots, recordings, annotations, and a full media library — built with a beautiful, modern interface for Apple Silicon and Intel.",
+    description: "News explained through evidence: calm explainers on crashes, disasters, science and technology. An automated pipeline researches, fact-checks and renders each video, with sources and data published alongside it.",
     link: "https://frameiq.app/",
     image: "/projects/frameiq.png",
-    github: "https://github.com/simsketch/frameiq",
-    tags: ["Swift", "macOS", "Native", "Founder"],
-    period: "2025 — Present",
-    number: "17"
+    tags: ["YouTube", "HyperFrames", "AI Pipeline", "Founder"],
+    period: "2026 — Present",
+    number: "20"
   },
   {
     title: "CloudMatch",
@@ -180,7 +206,7 @@ const startups = [
     github: "https://github.com/simsketch/cloudmatch",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Founder"],
     period: "2025 — Present",
-    number: "18"
+    number: "21"
   },
   {
     title: "OddsIQ",
@@ -190,7 +216,7 @@ const startups = [
     github: "https://github.com/simsketch/oddsiq",
     tags: ["Next.js", "TypeScript", "AI", "Founder"],
     period: "2025 — Present",
-    number: "19"
+    number: "22"
   },
   {
     title: "BoardIQ",
@@ -200,7 +226,7 @@ const startups = [
     github: "https://github.com/simsketch/boardiq",
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "Founder"],
     period: "2025 — Present",
-    number: "20"
+    number: "23"
   },
   {
     title: "4hoy",
@@ -210,7 +236,7 @@ const startups = [
     github: "https://github.com/simsketch/4hoy",
     tags: ["React", "TypeScript", "Vite", "Founder"],
     period: "2025 — Present",
-    number: "21"
+    number: "24"
   }
 ]
 

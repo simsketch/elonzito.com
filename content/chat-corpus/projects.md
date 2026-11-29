@@ -1,15 +1,36 @@
 # Projects and products
 
+## StarGuardOS
+
+StarGuardOS (2026 — Present). The operating system StarGuard Labs builds for every client: AI departments handle content, social, marketing, intake and operations, you approve the work from any device, and every number shows where it came from. It already runs a working law firm.
+
+Built with Next.js, Python, AI Agents, Co-owner.
+Elon's role: starGuard Labs.
+
+## 500x Engineer
+
+500x Engineer (2026 — Present). A YouTube channel and free Skool community about building with AI. The newest AI tools tested the week they launch, explained in daily Shorts and long-form episodes, then built with live. Most of the production runs on an agent pipeline: research, fact-checking, voice, render and publishing.
+
+Built with Claude Code, HyperFrames, AI Agents.
+Elon's role: founder.
+
+## Teamadoo
+
+Teamadoo (2026 — Present). The bilingual club app for youth sports. Directors get one dashboard for the whole club, coaches get schedules, team chat, game-day tools and a 3D Tactics Board for 32 sports, and families stay in the loop in French or English, with Teamadoo AI to answer questions.
+
+Built with Next.js, Expo, React Native.
+Elon's role: lead Engineer.
+
 ## KidCash
 
-KidCash (2024 — Present). Digital allowance tracker that helps parents manage children's allowances and monitor savings goals with a fun, kid-friendly interface.
+KidCash (2024 — Present). Allowance tracker that teaches kids money skills: automated allowances, printable QR bills, savings interest, and the KidCash Universe of money lessons and games. Free for one kid.
 
 Built with Next.js, TypeScript, Tailwind CSS.
 Elon's role: founder.
 
 ## TimeIQ
 
-TimeIQ (2024 — Present). Smart scheduling platform that eliminates email-based meeting coordination. Shareable booking links with calendar sync, automatic timezone detection, and configurable buffer times.
+TimeIQ (2024 — Present). Forward it a soccer PDF, a band email or a team-app screenshot and every event lands on your calendar. One booking link for all your calendars, with your open times shown in any time zone.
 
 Built with Next.js, TypeScript, Tailwind CSS.
 Elon's role: founder.
@@ -37,21 +58,21 @@ Elon's role: founder.
 
 ## TouchGuides
 
-TouchGuides (Feb 2023 — Present). Everything you need to host! TouchGuides allows hosts to create personalized recommendations for their guests, ensuring a unique and memorable stay.
+TouchGuides (Feb 2023 — Present). Digital guidebooks for vacation rentals. Hosts build a mobile guidebook with WiFi, check-in, house rules and directions in minutes, then share it with guests as one link.
 
 Built with React, Node.js, MongoDB.
 Elon's role: founder.
 
 ## Avilon AI
 
-Avilon AI (2024 — Present). AI-powered conversation rehearsal platform. Create digital twins from a photo and voice sample, then practice difficult conversations with realistic lip-synced video responses.
+Avilon AI (2024 — Present). AI therapy companion for everyday mental wellness: a supportive space to talk things through, between sessions or whenever you need it.
 
 Built with Next.js, TypeScript, AI/ML.
 Elon's role: founder.
 
 ## CampsiteIQ
 
-CampsiteIQ (2024 — Present). All-in-one campground management software with an AI reservation assistant, digital guidebooks, and a centralized operations dashboard for properties and analytics.
+CampsiteIQ (2024 — Present). Software suite for campgrounds, RV parks and glamping sites: digital guidebooks for guests and an AI assistant that handles reservations.
 
 Built with Astro, TypeScript, AI.
 Elon's role: founder.
@@ -65,7 +86,7 @@ Elon's role: founder.
 
 ## MemoryIQ
 
-MemoryIQ (2025 — Present). AI-powered shared memory platform. Capture thoughts from anywhere, search by meaning, and share knowledge across all your AI tools — one brain for every AI.
+MemoryIQ (2025 — Present). AI-powered second brain. Capture thoughts, organize what you know, and let AI surface insights from your personal knowledge base.
 
 Built with Next.js, TypeScript, AI.
 Elon's role: founder.
@@ -79,7 +100,7 @@ Elon's role: founder.
 
 ## ScopeHero
 
-ScopeHero (2025 — Present). AI-powered proposal generator for freelancers and small agencies. Turn a plain-language project description into a complete, branded, interactive HTML proposal — scope of work, investment breakdown, roadmap, and more.
+ScopeHero (2025 — Present). AI proposals for agencies. Describe a project and get a client-ready proposal in minutes, with scope, phases, risks, roadmap and pricing written in your agency's voice.
 
 Built with Next.js, TypeScript, AI.
 Elon's role: founder.
@@ -107,16 +128,16 @@ Elon's role: founder.
 
 ## FeedbackIQ
 
-FeedbackIQ (2025 — Present). Drop a widget on your site, collect user feedback, and let an AI agent read your codebase and open a pull request — automatically turning suggestions into code changes.
+FeedbackIQ (2025 — Present). User feedback, shipped as code. A widget collects feedback on your site, then Claude reads it, writes the change and opens the pull request on GitHub.
 
 Built with Next.js, TypeScript, AI.
 Elon's role: founder.
 
 ## FrameIQ
 
-FrameIQ (2025 — Present). Native macOS screen capture app with screenshots, recordings, annotations, and a full media library — built with a beautiful, modern interface for Apple Silicon and Intel.
+FrameIQ (2026 — Present). News explained through evidence: calm explainers on crashes, disasters, science and technology. An automated pipeline researches, fact-checks and renders each video, with sources and data published alongside it.
 
-Built with Swift, macOS, Native.
+Built with YouTube, HyperFrames, AI Pipeline.
 Elon's role: founder.
 
 ## CloudMatch
