@@ -2,7 +2,8 @@ const logos = [
   { name: 'Humana', src: '/logos/humana.svg', h: 28 },
   { name: 'FPL', src: '/logos/fpl.svg', h: 44 },
   { name: 'NextEra Energy', src: '/logos/nextera-energy.svg', h: 44 },
-  { name: 'Hotwire', src: '/logos/hotwire.svg', h: 26 },
+  // The only logo file Hotwire Communications publishes is white, so it is inverted.
+  { name: 'Hotwire Communications', src: '/logos/hotwire-communications.png', h: 38, invert: true },
   { name: 'ABC News', src: '/logos/abc-news.svg', h: 30 },
   { name: 'Fox News', src: '/logos/fox-news.svg', h: 44 },
   { name: 'Kaiser Permanente', src: '/logos/kaiser-permanente.svg', h: 26 },
@@ -20,7 +21,7 @@ export default function LogoMarquee() {
         Built for teams at
       </p>
       {/* Four copies so half the track always covers wide screens; the animation shifts by half. */}
-      <div className="flex w-max items-center animate-marquee" style={{ animationDuration: '45s' }}>
+      <div className="flex w-max items-center animate-marquee" style={{ animationDuration: '120s' }}>
         {[0, 1, 2, 3].map((copy) =>
           logos.map((logo) => (
             <img
@@ -31,7 +32,7 @@ export default function LogoMarquee() {
               height={logo.h}
               style={{ height: logo.h }}
               loading="lazy"
-              className="mx-10 w-auto shrink-0 grayscale opacity-60"
+              className={`mx-10 w-auto shrink-0 grayscale opacity-60 ${'invert' in logo ? 'invert' : ''}`}
             />
           ))
         )}
